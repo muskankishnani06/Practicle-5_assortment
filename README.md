@@ -1,9 +1,13 @@
 GDB links:-
 
 Q1:-https://onlinegdb.com/G0MwN4Eqd
+
 Q2:-https://onlinegdb.com/MBpsAUQD7
+
 Q3:-https://onlinegdb.com/r83LY4w-i
+
 Q4:-https://onlinegdb.com/NSb34hWjz
+
 Q5:-https://onlinegdb.com/pNqjiknjm
 
 # 📦 C Array Programs
